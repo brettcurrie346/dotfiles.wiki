@@ -1,5 +1,5 @@
 ## what dis?
-these tips are for terminal noobs and wizards alike.
+these tips are for terminal noobs and wizards alike.  
 \*not that there will be a bash tip _every_ day. but on days when there is a bash tip, I'll do my dang best to put it here. 
 
 
