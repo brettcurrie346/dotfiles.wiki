@@ -11,6 +11,8 @@ if you work with computers, you should get to know your terminal! (actually if y
 ## tips
 * [what is bash](#what-is-bash)
 
+***
+
 ### what is bash
 *28 august 2018*
 
